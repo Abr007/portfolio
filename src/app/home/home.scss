@@ -1,0 +1,15 @@
+/* Media query for mobile devices */
+@media (max-width: 768px) {
+    .home-container {
+        padding-bottom: 10px; /* Adjust padding bottom */
+        margin-bottom: 10px; /* Adjust margin bottom */
+    }
+
+    .content-home-div {
+        padding-bottom: 10px; /* Adjust padding bottom for content */
+    }
+
+    .mypic-home-div {
+        margin-bottom: 10px; /* Adjust margin bottom for image */
+    }
+}

@@ -1,0 +1,77 @@
+<section id="experience" class="experience-container">
+
+  <!-- Mpac -->
+  <div class="experiencesection">
+    <div class="experience-head-section">
+      <div>
+        <h1 class="revealUp">Experience Highlights</h1>
+        <p class="company-name">TCS: <span>Feb 2020 - Aug 2022</span></p>
+        <p class="revealSide company-role-description">
+          As a Software Developer at TCS, contributed to the design and development of scalable, enterprise-level applications using Angular and RESTful APIs. Collaborated with global teams in an Agile environment, delivering responsive, high-performance front-end solutions that aligned with client and business objectives.
+        </p>
+      </div>
+      <div class="arrow-container">
+        <i class="fa-solid fa-angle-double-down arrow bounce" aria-hidden="true"></i>
+      </div>
+    </div>
+
+    <hr />
+
+    <p (click)="toggle(1)" class="revealUp project-list-item">
+      <i *ngIf="!projectItem1" class="fa-solid fa-arrow-down icon" aria-hidden="true"></i>
+      <i *ngIf="projectItem1" class="fa-solid fa-arrow-up icon" aria-hidden="true"></i>
+      &nbsp;Served as the Front-End Lead for a leading international insurance company, spearheading the development of a robust, enterprise-scale application supporting various transactional workflows such as policy management, claims processing, and customer onboarding. Oversaw the front-end architecture, reusable component design, and performance optimization to ensure a seamless, secure, and responsive user experience.
+    </p>
+
+    <app-collapse [isOpen]="projectItem1">
+      <div class="exp-item">
+        <ul class="experience-list">
+          <li>Transformed detailed design mockups into functional, responsive components.</li>
+          <li>Prepared technical documentation, participated in Agile sprint planning, backlog grooming, and client demos.</li>
+          <li>Built complex forms with robust validation and integrated backend APIs.</li>
+          <li>Developed and optimized transaction-based modules for multiple insurance processes, ensuring compliance with business logic and API standards</li>
+          <li>Designed and implemented modular, reusable Angular components and state management using RxJS and NgRx.</li>
+        </ul>
+      </div>
+    </app-collapse>
+  </div>
+</section>
+  <hr />
+
+  <!-- Vosyn AI -->
+   <section id="experience" class="experience-container">
+  <div class="experiencesection">
+    <div class="experience-head-section">
+      <div>
+        <p class="company-name">Techware Software Solutions: <span>Apr 2019 - Jan 2020</span></p>
+        <p class="company-role-description revealSide">
+         Worked as a Junior Front-End Developer in an Agile environment, contributing to the development of responsive web applications and hybrid mobile apps. Focused on crafting clean UI components, integrating REST APIs, and ensuring cross-platform compatibility while supporting product releases and demos.
+        </p>
+      </div>
+      <div class="arrow-container">
+        <i class="fa-solid fa-angle-double-down arrow bounce" aria-hidden="true"></i>
+      </div>
+    </div>
+
+    <hr />
+
+    <p (click)="toggle(2)" class="revealUp project-list-item">
+      <i *ngIf="!projectItem2" class="fa-solid fa-arrow-down icon" aria-hidden="true"></i>
+      <i *ngIf="projectItem2" class="fa-solid fa-arrow-up icon" aria-hidden="true"></i>
+      &nbsp;Worked on multiple client projects focusing on responsive web and hybrid mobile applications. Contributed to designing and developing engaging, scalable interfaces while integrating RESTful APIs and ensuring compatibility across platforms and devices.
+    </p>
+
+    <app-collapse [isOpen]="projectItem2">
+      <div class="exp-item">
+        <ul class="experience-list">
+          <li>Developed responsive web pages using Angular, Bootstrap, and SCSS, following modern UI design principles.</li>
+          <li>Integrated backend REST APIs to deliver smooth, data-driven front-end performance.</li>
+          <li>Managed bug tracking and resolution using JIRA, ensuring timely delivery and clean deployments.</li>
+          <li>Maintained clean, version-controlled code using GitHub, following team collaboration workflows and code review standards.</li>
+        </ul>
+      </div>
+    </app-collapse>
+  </div>
+   </section>
+  <hr />
+

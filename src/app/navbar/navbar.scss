@@ -1,0 +1,159 @@
+@import '../../variables';
+
+// Fixed navbar container
+.navbarcontainer {
+  position: fixed !important;
+  left: 20px !important;
+  right: 20px !important;
+  top: 10px !important;
+  z-index: 10;
+}
+
+// Desktop navigation bar
+#navbar-desktop {
+  border-radius: $border-radius !important;
+  height: 50px;
+  padding: 10px 20px;
+  background-color: $primary-color;
+  border: none;
+  box-shadow: 0px 0px 6px rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+// Mobile hamburger navigation (hidden by default)
+#navbar-hamburger {
+  display: none;
+  border-radius: $border-radius !important;
+  height: 50px;
+  padding: 10px 20px;
+  background-color: $primary-color;
+  border: none;
+  box-shadow: 0px 0px 6px rgba(0, 0, 0, 0.4);
+  justify-content: space-between;
+  align-items: center;
+}
+
+// Logo/initials
+.header-title {
+  color: $text-light;
+  letter-spacing: 2px;
+  font-size: 30px;
+  font-family: 'Sometype Mono', monospace;
+  margin: 0;
+}
+
+// Desktop navigation links
+.navbar-links {
+  display: flex;
+  gap: 3rem;
+  font-weight: bold;
+  font-size: 22px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  a {
+    color: $text-light !important;
+    text-decoration: none !important;
+    font-family: 'Sometype Mono', monospace;
+
+    &:hover {
+      color: $secondary-color !important;
+      text-decoration: underline !important;
+      text-underline-offset: 0.5rem !important;
+    }
+  }
+}
+
+// Hamburger menu wrapper
+.hamburger-menu {
+  position: relative;
+}
+
+// Hamburger icon (three lines)
+.hamburger-icon {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 24px;
+  width: 30px;
+  cursor: pointer;
+
+  span {
+    width: 100%;
+    height: 2px;
+    background-color: $text-light;
+    transition: all $transition-time ease-in-out;
+  }
+
+  // Animated X when menu is open
+  &.open {
+    span {
+      &:first-child {
+        transform: rotate(45deg) translate(10px, 5px);
+      }
+
+      &:nth-child(2) {
+        opacity: 0;
+      }
+
+      &:last-child {
+        transform: rotate(-45deg) translate(10px, -5px);
+      }
+    }
+  }
+}
+
+// Mobile dropdown menu
+.menu-links {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background-color: $primary-color;
+  width: fit-content;
+  max-height: 0;
+  overflow: hidden;
+  transition: all 0.3s ease-in-out;
+  border-radius: $border-radius;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+
+  li {
+    a {
+      display: block;
+      padding: 15px 30px;
+      text-align: center;
+      font-size: 1.2rem;
+      color: $text-light;
+      text-decoration: none;
+      transition: all $transition-time ease-in-out;
+      white-space: nowrap;
+
+      &:hover {
+        color: $secondary-color;
+        background-color: rgba(255, 255, 255, 0.1);
+      }
+    }
+  }
+
+  // Show menu when open
+  &.open {
+    max-height: 400px;
+    margin-top: 10px;
+    box-shadow: 0px 0px 6px rgba(0, 0, 0, 0.4);
+  }
+}
+
+// Switch to mobile menu on smaller screens
+@media screen and (max-width: 1200px) {
+  #navbar-desktop {
+    display: none !important;
+  }
+
+  #navbar-hamburger {
+    display: flex !important;
+  }
+}

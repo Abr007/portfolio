@@ -1,0 +1,90 @@
+@import '../../variables';
+
+// Technology section container
+.techContainer {
+  margin-top: 30px;
+  background-color: $primary-color;
+  color: $text-light;
+  padding-bottom: 30px;
+
+  // Section title
+  .technology-title {
+    font-family: 'Michroma', sans-serif;
+    text-align: center;
+    font-size: 5vh;
+    padding-top: 30px;
+  }
+
+  .technology-list {
+    text-align: center;
+  }
+
+  // Grid layout for tech items
+  .tech-list {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    row-gap: 30px;
+  }
+
+  // Individual technology item
+  .tech-item {
+    position: relative;
+    font-size: 1.5rem;
+    font-weight: bold;
+
+    // Show name on hover, fade icon
+    &:hover {
+      .tech-icon {
+        opacity: 0.3;
+      }
+
+      .tech-item-name {
+        opacity: 1;
+      }
+    }
+  }
+
+  // Technology icon
+  .tech-icon {
+    font-size: 80px;
+    transition: opacity 0.5s ease;
+  }
+
+  // Technology name (hidden by default, shows on hover)
+  .tech-item-name {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    opacity: 0;
+    font-size: 1.2rem;
+    transition: opacity 0.5s ease;
+    white-space: nowrap;
+  }
+}
+
+// Tablet responsive - 3 columns
+@media screen and (max-width: 1200px) {
+  .tech-list {
+    grid-template-columns: repeat(3, 1fr) !important;
+  }
+}
+
+// Mobile responsive - 2 columns
+@media screen and (max-width: 768px) {
+  .tech-list {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+
+  .tech-icon {
+    font-size: 60px !important;
+  }
+}
+
+// Small mobile - 1 column
+@media screen and (max-width: 480px) {
+  .tech-list {
+    grid-template-columns: 1fr !important;
+  }
+}
